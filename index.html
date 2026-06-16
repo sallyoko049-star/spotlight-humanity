@@ -1,0 +1,1199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Spotlight Humanity — Donate cryptocurrency to feed families in need. 100% blockchain-verified."
+    />
+    <meta name="theme-color" content="#142f6e" />
+    <title>Spotlight Humanity | Feed a Life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ═══════════════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════════════ -->
+    <nav
+      class="ac-nav"
+      id="ac-nav"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="nav-inner">
+        <a
+          class="nav-brand"
+          href="#"
+          onclick="
+            navigate('home');
+            return false;
+          "
+          aria-label="Home"
+        >
+          <div class="nav-logo" aria-hidden="true">S</div>
+          <span>Spotlight Humanity</span>
+        </a>
+        <div class="nav-links-d" role="menubar">
+          <a
+            href="#"
+            class="nav-link"
+            data-page="about"
+            onclick="
+              navigate('about');
+              return false;
+            "
+            role="menuitem"
+            >About</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            data-page="impact"
+            onclick="
+              navigate('impact');
+              return false;
+            "
+            role="menuitem"
+            >Our Impact</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            data-page="transparency"
+            onclick="
+              navigate('transparency');
+              return false;
+            "
+            role="menuitem"
+            >Transparency</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            data-page="contact"
+            onclick="
+              navigate('contact');
+              return false;
+            "
+            role="menuitem"
+            >Contact</a
+          >
+        </div>
+        <button class="nav-cta" onclick="openFAL()">Donate Now</button>
+        <button
+          class="hamburger"
+          id="hamburger"
+          onclick="toggleNav()"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="nav-drawer" id="nav-drawer" aria-hidden="true">
+        <a
+          href="#"
+          class="drawer-link"
+          data-page="about"
+          onclick="
+            navigate('about');
+            return false;
+          "
+          >About</a
+        >
+        <a
+          href="#"
+          class="drawer-link"
+          data-page="impact"
+          onclick="
+            navigate('impact');
+            return false;
+          "
+          >Our Impact</a
+        >
+        <a
+          href="#"
+          class="drawer-link"
+          data-page="transparency"
+          onclick="
+            navigate('transparency');
+            return false;
+          "
+          >Transparency</a
+        >
+        <a
+          href="#"
+          class="drawer-link"
+          data-page="contact"
+          onclick="
+            navigate('contact');
+            return false;
+          "
+          >Contact</a
+        >
+        <div class="drawer-divider"></div>
+        <button class="drawer-donate" onclick="openFAL()">
+          &#128153; Donate Now
+        </button>
+      </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════
+     HOME
+════════════════════════════════════════════════════ -->
+    <section id="page-home" class="page-section is-active">
+      <div class="page page-home-wrap">
+        <div class="card" role="region" aria-label="Spotlight Humanity profile">
+          <div class="cover">
+            <div
+              class="cover-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1593113630400-ea4288922497?w=900&auto=format&fit=crop&q=80&quot;);
+              "
+              aria-hidden="true"
+            ></div>
+            <div class="cover-overlay" aria-hidden="true"></div>
+            <div class="cover-badge">&#129309; spotlight</div>
+            <div class="avatar-wrap" aria-hidden="true">
+              <div class="avatar">
+                <svg
+                  viewBox="0 0 48 48"
+                  width="44"
+                  height="44"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <circle cx="24" cy="24" r="24" fill="#142f6e" />
+                  <path
+                    d="M24 12C17 12 11 18 11 24C11 27.5 12.8 30.5 16 32.5L19.5 29C17.5 27.3 16.5 25.7 16.5 24C16.5 20.2 20 16.5 24 16.5C28 16.5 31.5 20.2 31.5 24C31.5 27.8 28 31.5 24 31.5C22.3 31.5 20.8 31 19.5 30L16 33.5C17.8 35.2 20.8 36 24 36C31 36 37 30 37 24C37 18 31 12 24 12Z"
+                    fill="#60a5fa"
+                  />
+                  <circle cx="24" cy="24" r="4" fill="#bfdbfe" />
+                </svg>
+              </div>
+              <div class="verified" aria-label="Verified">&#10003;</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <h1 class="org-name">Spotlight Humanity</h1>
+            <div class="trust-row">
+              <span class="tline"
+                >&#128205; U.S. Based &middot; Globally Operated &#127757;</span
+              >
+              <span class="tline">501(c)(3) Registered Nonprofit &#9989;</span>
+              <span class="tline"
+                >5M+ Supporters Across All Socials &#10024;</span
+              >
+              <span class="tline"
+                >Zakat Eligible &middot; Powered by You &#9889;</span
+              >
+            </div>
+            <div class="social-row">
+              <a class="social-btn" href="#" aria-label="Facebook">f</a>
+              <a class="social-btn" href="#" aria-label="LinkedIn">in</a>
+              <a class="social-btn" href="#" aria-label="YouTube">&#9654;</a>
+              <a class="social-btn" href="#" aria-label="TikTok">&#9835;</a>
+            </div>
+            <div class="card-divider"></div>
+            <button class="btn-campaign" onclick="openFAL()">
+              <div style="display: flex; align-items: center; gap: 10px">
+                <div class="camp-icon">&#127869;&#65039;</div>
+                <span>Feed a Life</span>
+              </div>
+              <div class="camp-arrow">&#8599;</div>
+            </button>
+            <div id="tier-buttons" role="list"></div>
+          </div>
+        </div>
+        <div class="impact-strip">
+          <div class="impact-photos" aria-hidden="true">
+            <div class="impact-cell">&#129367;</div>
+            <div class="impact-cell">&#128103;</div>
+            <div class="impact-cell">&#127968;</div>
+          </div>
+          <p class="impact-label">
+            Your gift fills plates &middot; heals lives &middot; rebuilds hope
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════════════════ -->
+    <section id="page-about" class="page-section">
+      <!-- Hero -->
+      <div class="page-hero about-hero">
+        <div class="pg-shapes" aria-hidden="true">
+          <div class="pg-shape s1"></div>
+          <div class="pg-shape s2"></div>
+          <div class="pg-shape-ring s3"></div>
+          <div class="pg-shape s4"></div>
+        </div>
+        <div class="hero-content">
+          <span class="hero-eyebrow">Est. 2019 &bull; 501(c)(3) Nonprofit</span>
+          <h1 class="hero-h1">
+            We Are<br /><span class="hero-hl">Spotlight</span><br />Humanity
+          </h1>
+          <p class="hero-sub">
+            Lighting up lives one meal at a time. We believe no child should go
+            to bed hungry while the rest of the world moves on.
+          </p>
+          <div class="hero-btns">
+            <button class="btn-hp" onclick="openFAL()">Donate Now</button>
+            <a
+              href="#"
+              class="btn-hs"
+              onclick="
+                navigate('impact');
+                return false;
+              "
+              >Our Impact &#8594;</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Mission -->
+      <div class="sec mission-sec">
+        <div class="mission-text reveal">
+          <span class="sec-eyebrow">OUR MISSION</span>
+          <h2 class="sec-h2">Ending Hunger,<br />One Family at a Time</h2>
+          <p class="sec-body">
+            Spotlight Humanity was founded on a simple belief: that no human
+            being should suffer from hunger when the world has the resources to
+            feed everyone. We are on the ground, every single day, serving hot
+            meals and rebuilding lives.
+          </p>
+          <ul class="mission-list">
+            <li>
+              <span class="ml-dot">&#10003;</span>Serve 1 million meals by 2026
+            </li>
+            <li>
+              <span class="ml-dot">&#10003;</span>Reach 50 countries worldwide
+            </li>
+            <li>
+              <span class="ml-dot">&#10003;</span>Build 100 sustainable food
+              programs
+            </li>
+          </ul>
+        </div>
+        <div class="orbit-wrap reveal reveal-d2" aria-hidden="true">
+          <div class="orbit-center">&#127757;</div>
+          <div class="orbit-ring or1">
+            <div class="orbit-planet op1">&#127834;</div>
+          </div>
+          <div class="orbit-ring or2">
+            <div class="orbit-planet op2">&#128153;</div>
+          </div>
+          <div class="orbit-ring or3">
+            <div class="orbit-planet op3">&#127807;</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Values -->
+      <div class="sec values-sec">
+        <div class="sec-head">
+          <span class="sec-eyebrow">CORE VALUES</span>
+          <h2 class="sec-h2">What Drives Us</h2>
+        </div>
+        <div class="values-grid">
+          <div class="tilt-card v-card reveal reveal-d1">
+            <div class="vc-icon-wrap">&#128269;</div>
+            <h3 class="vc-title">Transparency</h3>
+            <p class="vc-body">
+              Every dollar tracked on-chain. Our wallet addresses are public,
+              audited, and verifiable by anyone, anywhere, at any time.
+            </p>
+          </div>
+          <div class="tilt-card v-card reveal reveal-d2">
+            <div class="vc-icon-wrap">&#128153;</div>
+            <h3 class="vc-title">Compassion</h3>
+            <p class="vc-body">
+              We lead with empathy. Every decision we make is grounded in the
+              lived experiences of the people we serve.
+            </p>
+          </div>
+          <div class="tilt-card v-card reveal reveal-d3">
+            <div class="vc-icon-wrap">&#129309;</div>
+            <h3 class="vc-title">Community</h3>
+            <p class="vc-body">
+              We don&rsquo;t work for communities; we work with them. Local
+              leaders drive the solutions. We provide the resources.
+            </p>
+          </div>
+          <div class="tilt-card v-card reveal reveal-d4">
+            <div class="vc-icon-wrap">&#9889;</div>
+            <h3 class="vc-title">Impact</h3>
+            <p class="vc-body">
+              Every decision is measured by real-world outcomes. We track,
+              report, and publish every result openly.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline -->
+      <div class="sec timeline-sec">
+        <div class="sec-head">
+          <span class="sec-eyebrow">OUR JOURNEY</span>
+          <h2 class="sec-h2">How We Got Here</h2>
+        </div>
+        <div class="timeline">
+          <div class="tl-item reveal reveal-d1">
+            <div class="tl-left">
+              <div class="tl-yr">2019</div>
+              <div class="tl-vline"></div>
+            </div>
+            <div class="tl-card">
+              <h4 class="tl-title">Founded in Hope</h4>
+              <p class="tl-body">
+                A core team of 5 volunteers launched Spotlight Humanity with a
+                clear mission: feed 10,000 families by year&rsquo;s end. They
+                exceeded that goal in 4 months.
+              </p>
+            </div>
+          </div>
+          <div class="tl-item reveal reveal-d2">
+            <div class="tl-left">
+              <div class="tl-yr">2020</div>
+              <div class="tl-vline"></div>
+            </div>
+            <div class="tl-card">
+              <h4 class="tl-title">10,000 Meals Milestone</h4>
+              <p class="tl-body">
+                During the COVID-19 pandemic, we pivoted to emergency response,
+                delivering 10,000 meals across 3 countries in under 6
+                weeks&mdash;all blockchain-verified.
+              </p>
+            </div>
+          </div>
+          <div class="tl-item reveal reveal-d3">
+            <div class="tl-left">
+              <div class="tl-yr">2022</div>
+              <div class="tl-vline"></div>
+            </div>
+            <div class="tl-card">
+              <h4 class="tl-title">Global Expansion</h4>
+              <p class="tl-body">
+                We expanded operations to 8 countries across Africa, the Middle
+                East, and the Caribbean, partnering with UNHCR and local NGOs to
+                scale our reach.
+              </p>
+            </div>
+          </div>
+          <div class="tl-item reveal reveal-d4">
+            <div class="tl-left">
+              <div class="tl-yr">2025</div>
+              <div class="tl-vline last"></div>
+            </div>
+            <div class="tl-card">
+              <h4 class="tl-title">500K Meals Milestone</h4>
+              <p class="tl-body">
+                We hit half a million cumulative meals served. With 2,891 active
+                donors and growing, we are on track to serve 1 million meals by
+                2026.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Band -->
+      <div class="cta-band">
+        <div class="cta-shapes" aria-hidden="true">
+          <div class="cta-s1"></div>
+          <div class="cta-s2"></div>
+        </div>
+        <span class="sec-eyebrow" style="color: rgba(255, 255, 255, 0.6)"
+          >JOIN THE MOVEMENT</span
+        >
+        <h2 class="cta-h2">Ready to Change a Life?</h2>
+        <p class="cta-sub">
+          Join 2,891 donors who have already made a difference. Every dollar
+          goes directly to food on someone&rsquo;s plate.
+        </p>
+        <button class="btn-hp" onclick="openFAL()">Donate Now &#8594;</button>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+     OUR IMPACT
+════════════════════════════════════════════════════ -->
+    <section id="page-impact" class="page-section">
+      <!-- Dark hero with stat counters -->
+      <div class="impact-hero-dark">
+        <div class="ihd-bg" aria-hidden="true"></div>
+        <div class="ihd-content">
+          <span class="hero-eyebrow" style="color: rgba(255, 255, 255, 0.6)"
+            >MEASURABLE CHANGE</span
+          >
+          <h1 class="hero-h1" style="color: #fff">
+            Impact That<br /><span style="color: #60a5fa"
+              >Speaks for Itself</span
+            >
+          </h1>
+          <div class="stat-grid-4">
+            <div class="stat-item reveal">
+              <div class="stat-num" data-target="47823">0</div>
+              <div class="stat-icon" aria-hidden="true">&#127834;</div>
+              <div class="stat-label">Hot Meals Served</div>
+            </div>
+            <div class="stat-item reveal reveal-d1">
+              <div class="stat-num" data-target="12540">0</div>
+              <div class="stat-icon" aria-hidden="true">&#128103;</div>
+              <div class="stat-label">Children Helped</div>
+            </div>
+            <div class="stat-item reveal reveal-d2">
+              <div class="stat-num" data-target="384">0</div>
+              <div class="stat-icon" aria-hidden="true">&#127968;</div>
+              <div class="stat-label">Communities Reached</div>
+            </div>
+            <div class="stat-item reveal reveal-d3">
+              <div class="stat-num" data-target="2891">0</div>
+              <div class="stat-icon" aria-hidden="true">&#128153;</div>
+              <div class="stat-label">Generous Donors</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Campaigns -->
+      <div class="sec campaigns-sec">
+        <div class="sec-head">
+          <span class="sec-eyebrow">ACTIVE CAMPAIGNS</span>
+          <h2 class="sec-h2">Where Your Money Goes</h2>
+        </div>
+        <div class="camp-cards-grid">
+          <div class="camp-card reveal">
+            <div class="camp-card-icon">&#128680;</div>
+            <h3 class="camp-title">Emergency Food Relief</h3>
+            <p class="camp-desc">
+              Immediate food delivery to refugees and disaster-affected
+              communities across East Africa and the Horn of Africa.
+            </p>
+            <div class="camp-progress-wrap">
+              <div class="camp-progress-fill" data-width="70.6%"></div>
+            </div>
+            <div class="camp-foot">
+              <span class="camp-raised">$70,600 raised</span>
+              <span class="camp-pct-badge">70.6%</span>
+            </div>
+            <p class="camp-goal-txt">Goal: $100,000</p>
+            <button class="camp-cta" onclick="openFAL()">
+              Support This Campaign
+            </button>
+          </div>
+          <div class="camp-card reveal reveal-d1">
+            <div class="camp-card-icon">&#128218;</div>
+            <h3 class="camp-title">Education Access Program</h3>
+            <p class="camp-desc">
+              Providing school meal programs so children stay in school, learn
+              better, and break the cycle of poverty with every hot lunch.
+            </p>
+            <div class="camp-progress-wrap">
+              <div class="camp-progress-fill" data-width="55%"></div>
+            </div>
+            <div class="camp-foot">
+              <span class="camp-raised">$27,500 raised</span>
+              <span class="camp-pct-badge">55%</span>
+            </div>
+            <p class="camp-goal-txt">Goal: $50,000</p>
+            <button class="camp-cta" onclick="openFAL()">
+              Support This Campaign
+            </button>
+          </div>
+          <div class="camp-card reveal reveal-d2">
+            <div class="camp-card-icon">&#128167;</div>
+            <h3 class="camp-title">Clean Water Initiative</h3>
+            <p class="camp-desc">
+              Installing water purification systems in remote communities so
+              families have safe water for cooking, drinking, and hygiene.
+            </p>
+            <div class="camp-progress-wrap">
+              <div class="camp-progress-fill" data-width="32%"></div>
+            </div>
+            <div class="camp-foot">
+              <span class="camp-raised">$24,000 raised</span>
+              <span class="camp-pct-badge">32%</span>
+            </div>
+            <p class="camp-goal-txt">Goal: $75,000</p>
+            <button class="camp-cta" onclick="openFAL()">
+              Support This Campaign
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Annual Goals -->
+      <div class="sec goals-sec">
+        <div class="sec-head">
+          <span class="sec-eyebrow">2025 PROGRESS</span>
+          <h2 class="sec-h2">Annual Goals</h2>
+        </div>
+        <div class="goals-grid">
+          <div class="goal-item reveal">
+            <div class="goal-top">
+              <span class="goal-lbl">Meals Served</span
+              ><span class="goal-pct">47.8%</span>
+            </div>
+            <div class="alloc-bar-wrap">
+              <div class="alloc-fill" data-width="47.8%"></div>
+            </div>
+            <div class="goal-sub">47,823 of 100,000 target</div>
+          </div>
+          <div class="goal-item reveal reveal-d1">
+            <div class="goal-top">
+              <span class="goal-lbl">Active Donors</span
+              ><span class="goal-pct">57.8%</span>
+            </div>
+            <div class="alloc-bar-wrap">
+              <div class="alloc-fill" data-width="57.8%"></div>
+            </div>
+            <div class="goal-sub">2,891 of 5,000 target</div>
+          </div>
+          <div class="goal-item reveal reveal-d2">
+            <div class="goal-top">
+              <span class="goal-lbl">Communities Reached</span
+              ><span class="goal-pct">76.8%</span>
+            </div>
+            <div class="alloc-bar-wrap">
+              <div class="alloc-fill" data-width="76.8%"></div>
+            </div>
+            <div class="goal-sub">384 of 500 target</div>
+          </div>
+          <div class="goal-item reveal reveal-d3">
+            <div class="goal-top">
+              <span class="goal-lbl">Children Supported</span
+              ><span class="goal-pct">62.7%</span>
+            </div>
+            <div class="alloc-bar-wrap">
+              <div class="alloc-fill" data-width="62.7%"></div>
+            </div>
+            <div class="goal-sub">12,540 of 20,000 target</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Global Reach -->
+      <div class="sec reach-sec">
+        <div class="sec-head">
+          <span class="sec-eyebrow">COUNTRIES</span>
+          <h2 class="sec-h2 text-center">Our Global Reach</h2>
+        </div>
+        <div class="reach-grid">
+          <div class="reach-item reveal">
+            <span class="reach-flag">&#127482;&#127468;</span
+            ><span>Uganda</span>
+          </div>
+          <div class="reach-item reveal reveal-d1">
+            <span class="reach-flag">&#127472;&#127466;</span><span>Kenya</span>
+          </div>
+          <div class="reach-item reveal reveal-d2">
+            <span class="reach-flag">&#127466;&#127481;</span
+            ><span>Ethiopia</span>
+          </div>
+          <div class="reach-item reveal reveal-d3">
+            <span class="reach-flag">&#127480;&#127476;</span
+            ><span>Somalia</span>
+          </div>
+          <div class="reach-item reveal">
+            <span class="reach-flag">&#127475;&#127468;</span
+            ><span>Nigeria</span>
+          </div>
+          <div class="reach-item reveal reveal-d1">
+            <span class="reach-flag">&#127469;&#127481;</span><span>Haiti</span>
+          </div>
+          <div class="reach-item reveal reveal-d2">
+            <span class="reach-flag">&#127480;&#127486;</span><span>Syria</span>
+          </div>
+          <div class="reach-item reveal reveal-d3">
+            <span class="reach-flag">&#127486;&#127466;</span><span>Yemen</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+     TRANSPARENCY
+════════════════════════════════════════════════════ -->
+    <section id="page-transparency" class="page-section">
+      <!-- Hero -->
+      <div class="page-hero trans-hero">
+        <div class="pg-shapes" aria-hidden="true">
+          <div class="pg-shape s1"></div>
+          <div class="pg-shape-ring s3"></div>
+        </div>
+        <div class="hero-content">
+          <span class="hero-eyebrow">OPEN BOOKS</span>
+          <h1 class="hero-h1">
+            Full Transparency,<br /><span class="hero-hl">Full Trust</span>
+          </h1>
+          <p class="hero-sub">
+            Every transaction lives on the blockchain. Every dollar is public.
+            We believe accountability is the foundation of trust.
+          </p>
+        </div>
+      </div>
+
+      <!-- Fund Allocation -->
+      <div class="sec alloc-sec">
+        <div class="sec-head">
+          <span class="sec-eyebrow">FUND ALLOCATION</span>
+          <h2 class="sec-h2">How We Use Your Donations</h2>
+        </div>
+        <div class="alloc-rows">
+          <div class="alloc-row reveal">
+            <div class="alloc-info-row">
+              <span class="alloc-label"
+                >&#127833; Direct Aid to Beneficiaries</span
+              ><span class="alloc-pct-txt">95%</span>
+            </div>
+            <div class="alloc-bar-wrap large">
+              <div
+                class="alloc-fill"
+                data-width="95%"
+                style="background: linear-gradient(90deg, #1a4fa8, #2668d2)"
+              ></div>
+            </div>
+            <p class="alloc-note">
+              Hot meals, food packages, emergency supplies — delivered directly
+              to people in need.
+            </p>
+          </div>
+          <div class="alloc-row reveal reveal-d1">
+            <div class="alloc-info-row">
+              <span class="alloc-label"
+                >&#9881;&#65039; Operations &amp; Staffing</span
+              ><span class="alloc-pct-txt">3%</span>
+            </div>
+            <div class="alloc-bar-wrap large">
+              <div
+                class="alloc-fill"
+                data-width="3%"
+                style="background: #f0b429"
+              ></div>
+            </div>
+            <p class="alloc-note">
+              Salaries for field staff and coordinators ensuring donations reach
+              the right people.
+            </p>
+          </div>
+          <div class="alloc-row reveal reveal-d2">
+            <div class="alloc-info-row">
+              <span class="alloc-label"
+                >&#128187; Platform &amp; Technology</span
+              ><span class="alloc-pct-txt">2%</span>
+            </div>
+            <div class="alloc-bar-wrap large">
+              <div
+                class="alloc-fill"
+                data-width="2%"
+                style="background: #e74c3c"
+              ></div>
+            </div>
+            <p class="alloc-note">
+              Blockchain infrastructure and donation platform costs. Nothing
+              more.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Feed + Wallets -->
+      <div class="sec tx-sec">
+        <div class="tx-grid-2">
+          <div class="live-feed-panel reveal">
+            <div class="live-feed-head">
+              <span class="live-dot" aria-hidden="true"></span>Live Transactions
+            </div>
+            <div class="live-feed-list">
+              <div class="tx-item">
+                <span class="tx-coin btc">BTC</span
+                ><span class="tx-amt">0.0042 BTC</span
+                ><span class="tx-time">2m ago</span>
+              </div>
+              <div class="tx-item">
+                <span class="tx-coin eth">ETH</span
+                ><span class="tx-amt">0.085 ETH</span
+                ><span class="tx-time">7m ago</span>
+              </div>
+              <div class="tx-item">
+                <span class="tx-coin usdt">USDT</span
+                ><span class="tx-amt">150 USDT</span
+                ><span class="tx-time">15m ago</span>
+              </div>
+              <div class="tx-item">
+                <span class="tx-coin sol">SOL</span
+                ><span class="tx-amt">2.5 SOL</span
+                ><span class="tx-time">28m ago</span>
+              </div>
+              <div class="tx-item">
+                <span class="tx-coin bnb">BNB</span
+                ><span class="tx-amt">0.32 BNB</span
+                ><span class="tx-time">41m ago</span>
+              </div>
+            </div>
+          </div>
+          <div class="wallet-panel reveal reveal-d1">
+            <h3 class="wallet-panel-title">Public Blockchain Wallets</h3>
+            <div class="wallet-rows">
+              <div class="wallet-row">
+                <div
+                  class="wallet-sym"
+                  style="background: #f7931a22; color: #f7931a"
+                >
+                  BTC
+                </div>
+                <div class="wallet-addr-cell">
+                  bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh
+                </div>
+                <a
+                  href="https://blockchair.com/bitcoin"
+                  target="_blank"
+                  rel="noopener"
+                  class="wallet-link"
+                  >Explorer &#8599;</a
+                >
+              </div>
+              <div class="wallet-row">
+                <div
+                  class="wallet-sym"
+                  style="background: #627eea22; color: #627eea"
+                >
+                  ETH
+                </div>
+                <div class="wallet-addr-cell">
+                  0x3A9f7bC842e110dF8aA3B92cF5D0f4b2E7c84Bc
+                </div>
+                <a
+                  href="https://etherscan.io"
+                  target="_blank"
+                  rel="noopener"
+                  class="wallet-link"
+                  >Explorer &#8599;</a
+                >
+              </div>
+              <div class="wallet-row">
+                <div
+                  class="wallet-sym"
+                  style="background: #26a17b22; color: #26a17b"
+                >
+                  USDT
+                </div>
+                <div class="wallet-addr-cell">
+                  0x3A9f7bC842e110dF8aA3B92cF5D0f4b2E7c84Bc
+                </div>
+                <a
+                  href="https://etherscan.io"
+                  target="_blank"
+                  rel="noopener"
+                  class="wallet-link"
+                  >Explorer &#8599;</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Documents -->
+      <div class="sec docs-sec">
+        <div class="sec-head">
+          <span class="sec-eyebrow">RECORDS</span>
+          <h2 class="sec-h2">Public Documents</h2>
+        </div>
+        <div class="docs-grid">
+          <div class="doc-card reveal">
+            <div class="doc-icon">&#128196;</div>
+            <h4 class="doc-title">Annual Report 2024</h4>
+            <p class="doc-sub">
+              Full financial breakdown, beneficiary stats, and mission outcomes.
+            </p>
+            <button class="doc-dl">Download PDF &#8595;</button>
+          </div>
+          <div class="doc-card reveal reveal-d1">
+            <div class="doc-icon">&#128202;</div>
+            <h4 class="doc-title">Financial Audit 2024</h4>
+            <p class="doc-sub">
+              Independent third-party audit of all fund allocation and spending.
+            </p>
+            <button class="doc-dl">Download PDF &#8595;</button>
+          </div>
+          <div class="doc-card reveal reveal-d2">
+            <div class="doc-icon">&#127979;</div>
+            <h4 class="doc-title">IRS 990 Tax Filing</h4>
+            <p class="doc-sub">
+              Our full public tax return confirming 501(c)(3) nonprofit status.
+            </p>
+            <button class="doc-dl">Download PDF &#8595;</button>
+          </div>
+          <div class="doc-card reveal reveal-d3">
+            <div class="doc-icon">&#127775;</div>
+            <h4 class="doc-title">Impact Report Q4 2024</h4>
+            <p class="doc-sub">
+              Quarter 4 impact metrics — meals served, countries reached, donor
+              count.
+            </p>
+            <button class="doc-dl">Download PDF &#8595;</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Audit Badges -->
+      <div class="audit-band">
+        <div class="audit-badges">
+          <div class="audit-badge">
+            <span class="ab-icon">&#128737;</span>
+            <div>
+              <div class="ab-name">CertiK Audited</div>
+              <div class="ab-sub">Smart contract verified</div>
+            </div>
+          </div>
+          <div class="audit-badge">
+            <span class="ab-icon">&#128272;</span>
+            <div>
+              <div class="ab-name">OpenZeppelin</div>
+              <div class="ab-sub">Security reviewed</div>
+            </div>
+          </div>
+          <div class="audit-badge">
+            <span class="ab-icon">&#9989;</span>
+            <div>
+              <div class="ab-name">IRS 501(c)(3)</div>
+              <div class="ab-sub">Tax-exempt status</div>
+            </div>
+          </div>
+          <div class="audit-badge">
+            <span class="ab-icon">&#127760;</span>
+            <div>
+              <div class="ab-name">UNHCR Partner</div>
+              <div class="ab-sub">UN-affiliated org</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════════════════ -->
+    <section id="page-contact" class="page-section">
+      <!-- Hero -->
+      <div class="contact-hero-wrap">
+        <div class="pg-shapes" aria-hidden="true">
+          <div class="pg-shape s2"></div>
+          <div class="pg-shape-ring s3"></div>
+        </div>
+        <div class="hero-content">
+          <span class="hero-eyebrow">WE'RE HERE</span>
+          <h1 class="hero-h1">Get in Touch</h1>
+          <p class="hero-sub">
+            Have questions, want to partner, or just want to say hi? We&rsquo;d
+            love to hear from you.
+          </p>
+        </div>
+      </div>
+
+      <!-- Form + Info -->
+      <div class="sec contact-sec">
+        <div class="contact-grid-2">
+          <div class="contact-form-wrap reveal">
+            <h2 class="cf-heading">Send a Message</h2>
+            <div id="cf-form-body">
+              <div class="cf-name-row">
+                <div class="cf-field">
+                  <label class="cf-label" for="cf-name"
+                    >Full Name <span style="color: #e74c3c">*</span></label
+                  >
+                  <input
+                    class="cf-input"
+                    id="cf-name"
+                    type="text"
+                    placeholder="Jane Smith"
+                    autocomplete="name"
+                  />
+                </div>
+                <div class="cf-field">
+                  <label class="cf-label" for="cf-email"
+                    >Email Address <span style="color: #e74c3c">*</span></label
+                  >
+                  <input
+                    class="cf-input"
+                    id="cf-email"
+                    type="email"
+                    placeholder="jane@example.com"
+                    autocomplete="email"
+                  />
+                </div>
+              </div>
+              <div class="cf-field">
+                <label class="cf-label" for="cf-subject">Subject</label>
+                <input
+                  class="cf-input"
+                  id="cf-subject"
+                  type="text"
+                  placeholder="How can we help?"
+                />
+              </div>
+              <div class="cf-field">
+                <label class="cf-label" for="cf-message"
+                  >Message <span style="color: #e74c3c">*</span></label
+                >
+                <textarea
+                  class="cf-textarea"
+                  id="cf-message"
+                  placeholder="Tell us about yourself or your inquiry..."
+                  rows="5"
+                ></textarea>
+              </div>
+              <div
+                class="cf-err"
+                id="cf-err"
+                style="display: none"
+                role="alert"
+              ></div>
+              <button
+                class="btn-donate"
+                id="cf-submit"
+                onclick="submitContact()"
+              >
+                Send Message &#8594;
+              </button>
+            </div>
+            <div id="cf-success" style="display: none" class="cf-success-state">
+              <div style="font-size: 52px; margin-bottom: 14px">&#10003;</div>
+              <h3 class="cf-suc-title">Message Sent!</h3>
+              <p class="cf-suc-body">
+                Thank you for reaching out. Our team will respond within
+                24&ndash;48 hours.
+              </p>
+              <button
+                class="btn-donate"
+                style="margin-top: 16px"
+                onclick="resetCF()"
+              >
+                Send Another &#8594;
+              </button>
+            </div>
+          </div>
+
+          <div class="info-cards-col reveal reveal-d1">
+            <div class="info-card">
+              <div class="ic-icon">&#128231;</div>
+              <div>
+                <h4 class="ic-title">Email Us</h4>
+                <p class="ic-body">hello@spotlighthumanity.org</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="ic-icon">&#128205;</div>
+              <div>
+                <h4 class="ic-title">Our Address</h4>
+                <p class="ic-body">
+                  1234 Hope Street<br />New York, NY 10001, USA
+                </p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="ic-icon">&#128336;</div>
+              <div>
+                <h4 class="ic-title">Office Hours</h4>
+                <p class="ic-body">
+                  Mon &ndash; Fri: 9AM &ndash; 6PM EST<br />Sat: 10AM &ndash;
+                  2PM EST
+                </p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="ic-icon">&#128222;</div>
+              <div>
+                <h4 class="ic-title">Phone</h4>
+                <p class="ic-body">+1 (555) 247-8800</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ -->
+      <div class="sec faq-sec">
+        <div class="sec-head">
+          <span class="sec-eyebrow">FAQ</span>
+          <h2 class="sec-h2">Common Questions</h2>
+        </div>
+        <div class="faq-list">
+          <div
+            class="faq-item reveal"
+            onclick="toggleFAQ(0)"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onkeydown="
+              if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                toggleFAQ(0);
+              }
+            "
+          >
+            <div class="faq-q">
+              How do I track my crypto donation on the blockchain?<span
+                class="faq-arrow"
+                aria-hidden="true"
+                >&#9660;</span
+              >
+            </div>
+            <div class="faq-ans" id="faq-0">
+              <p>
+                Once you submit your donation with a Transaction ID or receipt,
+                our team verifies it on the relevant blockchain explorer
+                (Etherscan, Blockchair, etc.). You can search your transaction
+                ID on any public blockchain explorer to confirm the transfer
+                yourself &mdash; no account needed.
+              </p>
+            </div>
+          </div>
+          <div
+            class="faq-item reveal reveal-d1"
+            onclick="toggleFAQ(1)"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onkeydown="
+              if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                toggleFAQ(1);
+              }
+            "
+          >
+            <div class="faq-q">
+              Is my donation tax-deductible?<span
+                class="faq-arrow"
+                aria-hidden="true"
+                >&#9660;</span
+              >
+            </div>
+            <div class="faq-ans" id="faq-1">
+              <p>
+                Yes. Spotlight Humanity is a registered 501(c)(3) nonprofit
+                organization (EIN: 33-1754908). Donations made to us are
+                tax-deductible to the extent permitted by U.S. law. We will send
+                you a donation receipt by email. Consult your tax advisor for
+                specific guidance on crypto donation deductions.
+              </p>
+            </div>
+          </div>
+          <div
+            class="faq-item reveal reveal-d2"
+            onclick="toggleFAQ(2)"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onkeydown="
+              if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                toggleFAQ(2);
+              }
+            "
+          >
+            <div class="faq-q">
+              Can I cancel or modify a recurring monthly donation?<span
+                class="faq-arrow"
+                aria-hidden="true"
+                >&#9660;</span
+              >
+            </div>
+            <div class="faq-ans" id="faq-2">
+              <p>
+                Absolutely. Monthly commitments are voluntary and can be
+                cancelled or paused at any time by emailing us at
+                hello@spotlighthumanity.org. We will process your request within
+                24 hours. No penalties, no questions asked.
+              </p>
+            </div>
+          </div>
+          <div
+            class="faq-item reveal reveal-d3"
+            onclick="toggleFAQ(3)"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onkeydown="
+              if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                toggleFAQ(3);
+              }
+            "
+          >
+            <div class="faq-q">
+              How quickly will my donation be put to use?<span
+                class="faq-arrow"
+                aria-hidden="true"
+                >&#9660;</span
+              >
+            </div>
+            <div class="faq-ans" id="faq-3">
+              <p>
+                We aim to deploy 100% of verified donations within 72 hours of
+                confirmation. Our field teams operate daily, and funds are
+                converted and transferred to local partners the same week. You
+                can track campaign funding progress live on our Transparency
+                page.
+              </p>
+            </div>
+          </div>
+          <div
+            class="faq-item reveal reveal-d4"
+            onclick="toggleFAQ(4)"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onkeydown="
+              if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                toggleFAQ(4);
+              }
+            "
+          >
+            <div class="faq-q">
+              Which cryptocurrencies do you accept?<span
+                class="faq-arrow"
+                aria-hidden="true"
+                >&#9660;</span
+              >
+            </div>
+            <div class="faq-ans" id="faq-4">
+              <p>
+                We currently accept Bitcoin (BTC), Ethereum (ETH), Tether (USDT
+                on ERC-20 and TRC-20), Solana (SOL), and BNB (BEP-20). We are
+                actively adding more networks. Always double-check the correct
+                network before sending to avoid irreversible loss of funds.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+     MODAL ROOT  (JS-rendered)
+════════════════════════════════════════════════════ -->
+    <div
+      id="modal-root"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Donation form"
+    ></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
